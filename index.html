@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ротаракт клуб Тольятти Меркурий — молодые лидеры, которые делают добро</title>
+<meta name="description" content="Ротаракт клуб Тольятти Меркурий — сообщество молодёжи 18–30 лет: социальные проекты, лидерство, обучение и друзья по всему миру.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4efe6">
+<meta property="og:title" content="Ротаракт клуб Тольятти Меркурий">
+<meta property="og:description" content="Молодые лидеры Тольятти, которые делают добро вместе.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23d41367'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'>R</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4efe6; --paper:#fbf8f2; --ink:#1b1714; --muted:#6d655c; --line:rgba(27,23,20,.12);
+  --accent:#d41367; --accent-ink:#fff; --sun:#ff9e1b; --dark:#15110f;
+  --r:22px; --serif:"Playfair Display",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.serif{font-family:var(--serif)}
+em{font-style:italic;color:var(--accent)}
+::selection{background:var(--accent);color:#fff}
+
+/* unofficial notice */
+.notice{background:var(--ink);color:#f4efe6;font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.01em}
+.notice b{color:var(--sun);font-weight:600}
+
+/* header */
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.01em;line-height:1.1}
+.logo-mark{width:38px;height:38px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#fff;font:700 20px var(--serif);flex:none}
+.logo small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{opacity:.75;transition:opacity .2s}
+.nav ul a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:15px;transition:transform .25s var(--ease),box-shadow .25s var(--ease);will-change:transform}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--accent)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink),0 10px 24px -14px var(--ink)}
+.btn .arr{transition:transform .25s var(--ease)}
+.btn:hover .arr{transform:translateX(3px)}
+
+/* hero */
+.hero{padding:clamp(56px,9vw,120px) 0 40px;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 var(--accent);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(212,19,103,.5)}70%{box-shadow:0 0 0 10px rgba(212,19,103,0)}100%{box-shadow:0 0 0 0 rgba(212,19,103,0)}}
+h1{font:500 clamp(46px,8.4vw,124px)/.98 var(--serif);letter-spacing:-.03em;margin:22px 0 30px;max-width:12ch}
+h1 .line{display:block;overflow:hidden}
+h1 .line span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+h1 .line:nth-child(2) span{animation-delay:.08s}
+h1 .line:nth-child(3) span{animation-delay:.16s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:52ch}
+.lead strong{color:var(--ink);font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.hero-stats div{padding:20px 0 0}
+.hero-stats b{display:block;font:500 clamp(34px,4vw,52px)/1 var(--serif);letter-spacing:-.02em}
+.hero-stats span{font-size:13px;color:var(--muted)}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;margin-top:70px;background:var(--paper)}
+.marquee-track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marquee span{font:italic 500 clamp(24px,3vw,38px)/1 var(--serif);padding:22px 28px;white-space:nowrap;display:flex;align-items:center;gap:56px}
+.marquee span::after{content:"✦";color:var(--accent);font-style:normal;font-size:.6em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(80px,10vw,140px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+h2{font:500 clamp(36px,5.2vw,72px)/1.02 var(--serif);letter-spacing:-.025em}
+.sec-head p{color:var(--muted);max-width:46ch;justify-self:end}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;display:block}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.quote{grid-column:span 7;font:500 clamp(26px,3vw,40px)/1.2 var(--serif);letter-spacing:-.015em}
+.about-side{grid-column:9/span 4;color:var(--muted);display:flex;flex-direction:column;gap:18px}
+.about-side .tag{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:13px;color:var(--ink);margin:0 6px 6px 0}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(220px,auto);gap:16px}
+.card{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(27,23,20,.35)}
+.card h3{font:500 clamp(24px,2.3vw,32px)/1.1 var(--serif);letter-spacing:-.015em;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15.5px;max-width:42ch}
+.card .num{font:600 13px var(--sans);letter-spacing:.08em;color:var(--muted)}
+.c-big{grid-column:span 4;grid-row:span 2;background:var(--accent);color:#fff;border:0}
+.c-big p,.c-big .num{color:rgba(255,255,255,.82)}
+.c-big h3{font-size:clamp(34px,4.2vw,58px);max-width:12ch}
+.c-big .orb{position:absolute;right:-80px;top:-80px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff7bb0,transparent 60%),radial-gradient(circle at 70% 70%,var(--sun),transparent 55%);filter:blur(10px);opacity:.75;animation:float 12s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(-40px,50px) scale(1.08)}}
+.c-2{grid-column:span 2}
+.c-3{grid-column:span 3}
+.c-dark{background:var(--dark);color:#f4efe6;border:0}
+.c-dark p,.c-dark .num{color:rgba(244,239,230,.65)}
+.c-sun{background:var(--sun);border:0}
+.c-sun p,.c-sun .num{color:rgba(27,23,20,.72)}
+.icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(27,23,20,.06);font-size:22px;margin-bottom:auto}
+.c-big .icon,.c-dark .icon{background:rgba(255,255,255,.12)}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill-row span{padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.16);font-size:13px}
+
+/* projects (dark) */
+.dark{background:var(--dark);color:#f4efe6;border-radius:clamp(24px,4vw,48px);margin-inline:clamp(8px,1.5vw,20px)}
+.dark .sec-head p{color:rgba(244,239,230,.6)}
+.dark .kicker{color:var(--sun)}
+.list{border-top:1px solid rgba(244,239,230,.14)}
+.row{display:grid;grid-template-columns:90px 1.2fr 1fr 140px;gap:24px;align-items:center;padding:30px 0;border-bottom:1px solid rgba(244,239,230,.14);transition:padding .35s var(--ease),background .35s}
+.row:hover{padding-left:14px;background:linear-gradient(90deg,rgba(255,158,27,.07),transparent 60%)}
+.row .idx{font:500 14px var(--sans);color:rgba(244,239,230,.45)}
+.row h3{font:500 clamp(24px,2.6vw,36px)/1.1 var(--serif);letter-spacing:-.015em}
+.row p{color:rgba(244,239,230,.62);font-size:15.5px}
+.row .badge{justify-self:end;font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid rgba(244,239,230,.25);white-space:nowrap}
+.row .badge.live{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+
+/* timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ev{padding:26px;border-radius:var(--r);background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;min-height:250px}
+.ev time{font:600 13px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.ev h3{font:500 23px/1.15 var(--serif)}
+.ev p{color:var(--muted);font-size:15px;margin-top:auto}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.person{border-radius:var(--r);overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+.avatar{aspect-ratio:4/3;display:grid;place-items:center;font:500 84px var(--serif);color:#fff;position:relative;overflow:hidden}
+.avatar::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");mix-blend-mode:overlay}
+.a1{background:linear-gradient(140deg,#d41367,#ff7a59)}
+.a2{background:linear-gradient(140deg,#1b1714,#5a3d2b)}
+.a3{background:linear-gradient(140deg,#ff9e1b,#d41367)}
+.person div.info{padding:22px 24px}
+.person h3{font:500 24px/1.2 var(--serif)}
+.person p{color:var(--muted);font-size:14.5px;margin-top:4px}
+
+/* join */
+.join{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.join-main{background:var(--accent);color:#fff;border-radius:clamp(24px,3vw,36px);padding:clamp(32px,5vw,64px);position:relative;overflow:hidden}
+.join-main h2{max-width:11ch}
+.join-main p{color:rgba(255,255,255,.85);max-width:40ch;margin:22px 0 32px;font-size:18px}
+.join-main .btn{background:#fff;color:var(--accent)}
+.join-main .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.join-main .ring{position:absolute;right:-120px;bottom:-120px;width:380px;height:380px;border-radius:50%;border:60px solid rgba(255,255,255,.1)}
+.steps{display:flex;flex-direction:column;gap:16px}
+.step{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 28px;display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start}
+.step b{font:500 40px/1 var(--serif);color:var(--accent)}
+.step h3{font:600 18px var(--sans);margin-bottom:4px}
+.step p{color:var(--muted);font-size:15px}
+
+/* faq */
+.faq{max-width:860px}
+details{border-bottom:1px solid var(--line);padding:24px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font:500 clamp(20px,2vw,26px)/1.3 var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 28px/1 var(--sans);color:var(--accent);transition:transform .3s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:14px;max-width:68ch}
+
+/* footer */
+footer{padding:80px 0 40px;border-top:1px solid var(--line)}
+.f-big{font:500 clamp(56px,12vw,180px)/.9 var(--serif);letter-spacing:-.04em;margin-bottom:50px}
+.f-big em{display:inline-block}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;font-size:15px}
+.f-grid h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;font-weight:600}
+.f-grid a{display:block;margin-bottom:8px;opacity:.85}
+.f-grid a:hover{opacity:1;color:var(--accent)}
+.f-bottom{margin-top:50px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:13px;flex-wrap:wrap}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .nav ul{display:none}
+  .hero-row,.sec-head,.join{grid-template-columns:1fr}
+  .sec-head p{justify-self:start}
+  .quote,.about-side{grid-column:1/-1}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .c-big{grid-column:1/-1;grid-row:auto;min-height:380px}
+  .c-2,.c-3{grid-column:span 1}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .team{grid-template-columns:1fr 1fr}
+  .row{grid-template-columns:50px 1fr;gap:8px 16px}
+  .row p{grid-column:2}
+  .row .badge{grid-column:2;justify-self:start}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .nav .btn{padding:10px 16px;font-size:14px}
+  .logo small{display:none}
+  .bento,.timeline,.team{grid-template-columns:1fr}
+  .c-2,.c-3{grid-column:1/-1}
+  .hero-stats b{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  h1 .line span{transform:none}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="notice"><b>Неофициальный концепт-сайт.</b> Сделан как пример, клуб его не утверждал. Факты взяты из открытых публикаций Ротари клубов Тольятти.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="На главную">
+      <span class="logo-mark">R</span>
+      <span>Ротаракт Тольятти<small>клуб «Меркурий»</small></span>
+    </a>
+    <ul>
+      <li><a href="#about">О клубе</a></li>
+      <li><a href="#what">Что делаем</a></li>
+      <li><a href="#projects">Проекты</a></li>
+      <li><a href="#events">События</a></li>
+      <li><a href="#faq">Вопросы</a></li>
+    </ul>
+    <a href="#join" class="btn">Вступить <span class="arr">→</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:0">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot"></span>Набор открыт · 18–30 лет</span>
+      <h1>
+        <span class="line"><span>Молодые,</span></span>
+        <span class="line"><span>которые <em>делают</em></span></span>
+        <span class="line"><span>добро.</span></span>
+      </h1>
+      <div class="hero-row">
+        <div>
+          <p class="lead"><strong>Ротаракт клуб Тольятти Меркурий</strong> — молодёжное крыло Ротари. Запускаем социальные проекты для родного города, учимся у предпринимателей и дружим с ротарактовцами по всему миру.</p>
+          <div class="cta">
+            <a href="#join" class="btn">Прийти на встречу <span class="arr">→</span></a>
+            <a href="#projects" class="btn ghost">Наши проекты</a>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div><b data-count="6812">6812</b><span>клубов Ротаракт в мире</span></div>
+          <div><b data-count="146">146</b><span>стран</span></div>
+          <div><b data-count="2013">2013</b><span>Меркурий в Ротари</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Служение</span><span>Лидерство</span><span>Дружба</span><span>Тольятти — это мы</span><span>Rotary in Action</span><span>Добро в действии</span>
+        <span>Служение</span><span>Лидерство</span><span>Дружба</span><span>Тольятти — это мы</span><span>Rotary in Action</span><span>Добро в действии</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="quote reveal">
+        <span class="kicker">О клубе</span>
+        «Ротаракт» — это <em>ROTary ACTion</em>: Ротари в действии. Мы берём ценности большого клуба и воплощаем их энергией, скоростью и смелостью молодых.
+      </div>
+      <div class="about-side reveal">
+        <p>Клубы Ротаракт работают при Ротари клубах — те помогают опытом, связями и наставничеством. Наш «старший» клуб — Ротари клуб Тольятти Меркурий: с 2003 года бизнес-клуб при Торгово-промышленной палате, с 2013-го — часть Rotary International.</p>
+        <div>
+          <span class="tag">Социальные проекты</span><span class="tag">Фандрайзинг</span><span class="tag">Образование</span><span class="tag">Нетворкинг</span><span class="tag">Международные программы</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="what" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="kicker">Три направления</span><h2>Что мы <em>делаем</em></h2></div>
+        <p>Президент клуба на 2026/2027 год Вячеслав Пыдык выделяет три опоры: социальная активность, финансовая самостоятельность и обмен опытом с «большим» Ротари.</p>
+      </div>
+      <div class="bento">
+        <article class="card c-big reveal">
+          <div class="orb"></div>
+          <div class="icon">✦</div>
+          <div style="position:relative">
+            <span class="num">01 · Социальная активность</span>
+            <h3>Проекты, которые видно в городе</h3>
+            <p>Субботники, помощь детским домам, экскурсии «Тольятти — это мы», поддержка тольяттинского леса и детей с особенностями развития.</p>
+            <div class="pill-row"><span>Наш лес</span><span>Малыш, ты можешь!</span><span>Тольятти — это мы</span></div>
+          </div>
+        </article>
+        <article class="card c-2 c-dark reveal">
+          <div class="icon">₽</div>
+          <div><span class="num">02 · Фандрайзинг</span><h3>Сами зарабатываем на добро</h3><p>Акции и платные мероприятия, все сборы — на благотворительность.</p></div>
+        </article>
+        <article class="card c-2 c-sun reveal">
+          <div class="icon">✎</div>
+          <div><span class="num">03 · Образование</span><h3>Учимся у лучших</h3><p>Встречи с предпринимателями из Ротари: опыт, ошибки, контакты.</p></div>
+        </article>
+        <article class="card c-3 reveal">
+          <div class="icon">◎</div>
+          <div><span class="num">Лидерство</span><h3>RYLA и форумы</h3><p>Международная лидерская программа Rotary Youth Leadership Awards, экономические форумы Тольятти, межклубные проекты.</p></div>
+        </article>
+        <article class="card c-3 reveal">
+          <div class="icon">⌁</div>
+          <div><span class="num">Друзья по всему миру</span><h3>Сеть из 146 стран</h3><p>Ротаракт — одна из крупнейших молодёжных организаций: обмены, поездки, совместные проекты с клубами из других городов.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="dark">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="kicker">Проекты</span><h2>Добро <em style="color:var(--sun)">в действии</em></h2></div>
+        <p>То, что мы делаем сами и вместе с Ротари клубом Тольятти Меркурий.</p>
+      </div>
+      <div class="list">
+        <div class="row reveal"><span class="idx">/01</span><h3>Английский для путешествий</h3><p>Онлайн-школа разговорного английского: 6 занятий по субботам. Взнос от 100 ₽, все средства — на проекты клуба.</p><span class="badge live">Идёт набор</span></div>
+        <div class="row reveal"><span class="idx">/02</span><h3>Фабрика социальных проектов</h3><p>Идея превратить Ротаракт в инкубатор: молодёжь приносит идеи, Ротари помогает довести их до результата.</p><span class="badge">В проработке</span></div>
+        <div class="row reveal"><span class="idx">/03</span><h3>Наш лес</h3><p>1 гектар тольяттинского леса на попечении клуба: посадка саженцев, полив и уборка после пожаров 2010 года.</p><span class="badge">Каждый сезон</span></div>
+        <div class="row reveal"><span class="idx">/04</span><h3>Малыш, ты можешь!</h3><p>Оборудование и специалисты для детей с ДЦП в Тольятти и Кинеле — общероссийский проект Ротари.</p><span class="badge">Постоянно</span></div>
+        <div class="row reveal"><span class="idx">/05</span><h3>Тольятти — это мы</h3><p>Экосубботники и пешеходные экскурсии для горожан, которые хотят лучше узнать свой город.</p><span class="badge">Постоянно</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="kicker">Хроника</span><h2>Год <em>в событиях</em></h2></div>
+        <p>Несколько моментов 2026 года, в которых участвовали ребята из Ротаракта.</p>
+      </div>
+      <div class="timeline">
+        <article class="ev reveal"><time>19 марта</time><h3>Экономический форум «Сохраним компанию»</h3><p>Ротаракт — среди организаторов вместе с Ротари клубом Тольятти Меркурий и «Скрепкой».</p></article>
+        <article class="ev reveal"><time>9 апреля</time><h3>Экскурсия на «Лада Спорт»</h3><p>Ротарактовцы вместе с «большим» клубом на производстве спортивных автомобилей.</p></article>
+        <article class="ev reveal"><time>23–26 апреля</time><h3>RYLA в Екатеринбурге</h3><p>Международная лидерская программа Ротари — встреча поколений и обмен идеями.</p></article>
+        <article class="ev reveal"><time>С 15 августа</time><h3>Старт школы английского</h3><p>Первый поток фандрайзингового онлайн-курса для путешественников.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="kicker">Команда</span><h2>Кто <em>за рулём</em></h2></div>
+        <p>Президент Ротаракта меняется каждый год — так у каждого появляется шанс попробовать себя в роли лидера.</p>
+      </div>
+      <div class="team">
+        <article class="person reveal"><div class="avatar a1">В</div><div class="info"><h3>Вячеслав Пыдык</h3><p>Президент 2026/2027 · руководитель ресторана «Швили»</p></div></article>
+        <article class="person reveal"><div class="avatar a2">К</div><div class="info"><h3>Констанция Суркова</h3><p>Президент 2025/2026</p></div></article>
+        <article class="person reveal"><div class="avatar a3">Д</div><div class="info"><h3>Дмитрий Пилёвин</h3><p>Президент Ротари клуба Тольятти Меркурий 2026/2027, наставник</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" style="padding-top:0">
+    <div class="wrap join">
+      <div class="join-main reveal">
+        <div class="ring"></div>
+        <span class="kicker" style="color:#fff;opacity:.8">Присоединяйся</span>
+        <h2>Начни с одной встречи</h2>
+        <p>Приходи гостем: посмотри, как мы работаем, познакомься с командой и выбери проект по душе. Никаких обязательств.</p>
+        <div class="cta">
+          <a href="https://t.me/RotaractRussia" class="btn" target="_blank" rel="noopener">Telegram Ротаракта <span class="arr">→</span></a>
+          <a href="https://rotary-mercury.ru" class="btn ghost" target="_blank" rel="noopener">Сайт Ротари Меркурий</a>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><b>1</b><div><h3>Напиши нам</h3><p>Расскажи о себе и о том, что хочется делать.</p></div></div>
+        <div class="step reveal"><b>2</b><div><h3>Приходи на заседание</h3><p>Гостем, без вступительных формальностей.</p></div></div>
+        <div class="step reveal"><b>3</b><div><h3>Возьми проект</h3><p>Присоединись к текущему или предложи свой.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal"><div><span class="kicker">Вопросы</span><h2>Коротко <em>о главном</em></h2></div></div>
+      <div class="faq">
+        <details class="reveal"><summary>Кто может вступить?</summary><p>Молодые люди от 18 до 30 лет — студенты, специалисты, начинающие предприниматели. Главное — желание помогать и развиваться.</p></details>
+        <details class="reveal"><summary>Чем Ротаракт отличается от Ротари?</summary><p>Ротари объединяет состоявшихся профессионалов и руководителей, Ротаракт — молодёжь. Ротаракт-клубы работают при Ротари клубах, которые помогают им опытом и знаниями.</p></details>
+        <details class="reveal"><summary>Сколько времени это занимает?</summary><p>Сколько готов отдать. Кто-то приходит на встречи и субботники, кто-то ведёт собственный проект.</p></details>
+        <details class="reveal"><summary>Куда идут собранные деньги?</summary><p>На благотворительные проекты клуба: например, все взносы за занятия английским направляются на социальные проекты Ротаракта.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-big">Делаем <em>вместе.</em></div>
+    <div class="f-grid">
+      <div><h4>Ротаракт клуб Тольятти Меркурий</h4><p style="color:var(--muted);max-width:36ch">Молодёжное крыло Ротари клуба Тольятти Меркурий. Тольятти, Самарская область.</p></div>
+      <div><h4>Разделы</h4><a href="#about">О клубе</a><a href="#projects">Проекты</a><a href="#events">События</a></div>
+      <div><h4>Ротари</h4><a href="https://rotary-mercury.ru" target="_blank" rel="noopener">Ротари Меркурий</a><a href="https://rotaryrussia.ru" target="_blank" rel="noopener">Ротари Россия</a><a href="https://www.rotary.org/en/get-involved/rotaract-clubs" target="_blank" rel="noopener">Rotaract International</a></div>
+      <div><h4>Связь</h4><a href="https://t.me/RotaractRussia" target="_blank" rel="noopener">Telegram</a><a href="#join">Вступить</a></div>
+    </div>
+    <div class="f-bottom"><span>© 2026 · Неофициальный концепт-сайт</span><span>Rotary и Rotaract — товарные знаки Rotary International</span></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const els = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (!en.isIntersecting) return;
+    const sibs = [...en.target.parentElement.children].filter(c => c.classList.contains('reveal'));
+    en.target.style.transitionDelay = Math.min(sibs.indexOf(en.target), 5) * 70 + 'ms';
+    en.target.classList.add('in'); io.unobserve(en.target);
+  }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(e => io.observe(e));
+
+  document.querySelectorAll('[data-count]').forEach(el => {
+    const end = +el.dataset.count, start = end > 1900 ? 1990 : 0, t0 = performance.now(), dur = 1400;
+    const tick = t => { const p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 4);
+      el.textContent = Math.round(start + (end - start) * e); if (p < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+})();
+</script>
+</body>
+</html>
