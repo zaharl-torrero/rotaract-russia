@@ -57,11 +57,11 @@ header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px) saturate(1.4)
 .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 var(--accent);animation:pulse 2.4s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(212,19,103,.5)}70%{box-shadow:0 0 0 10px rgba(212,19,103,0)}100%{box-shadow:0 0 0 0 rgba(212,19,103,0)}}
 h1{font:500 clamp(46px,8.4vw,124px)/.98 var(--serif);letter-spacing:-.03em;margin:22px 0 30px;max-width:12ch}
-h1 .line{display:block;overflow:hidden}
-h1 .line span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+h1 .line{display:block}
+h1 .line span{display:inline-block;opacity:0;transform:translateY(.35em);filter:blur(6px);animation:rise 1s var(--ease) forwards}
 h1 .line:nth-child(2) span{animation-delay:.08s}
 h1 .line:nth-child(3) span{animation-delay:.16s}
-@keyframes rise{to{transform:none}}
+@keyframes rise{to{opacity:1;transform:none;filter:none}}
 .hero-row{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end}
 .lead{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:52ch}
 .lead strong{color:var(--ink);font-weight:600}
@@ -207,7 +207,7 @@ footer{padding:80px 0 40px;border-top:1px solid var(--line)}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
-  h1 .line span{transform:none}
+  h1 .line span{transform:none;opacity:1;filter:none}
   .reveal{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
